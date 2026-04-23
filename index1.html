@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Crumbs Bakery</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff8f0;
+    }
+
+    /* Header */
+    header {
+        background: #5c3d2e;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    header p {
+        margin: 5px;
+        color: #f3d9c1;
+    }
+
+    /* Navbar */
+    nav {
+        background: #8b5e3c;
+        display: flex;
+        justify-content: center;
+    }
+
+    nav a {
+        color: white;
+        padding: 14px 20px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        background: #d2691e;
+    }
+
+    /* Hero */
+    .hero {
+        background: url('https://images.unsplash.com/photo-1509440159596-0249088772ff') no-repeat center/cover;
+        height: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 32px;
+        font-weight: bold;
+        text-shadow: 2px 2px 5px black;
+    }
+
+    /* Container */
+    .container {
+        padding: 20px;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    /* Products */
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+        text-align: center;
+        transition: transform 0.2s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    .card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .card h3 {
+        margin: 10px 0;
+    }
+
+    .card p {
+        color: #777;
+    }
+
+    .price {
+        color: #d2691e;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+        background: #5c3d2e;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Sweet Crumbs Bakery</h1>
+    <p>Freshly Baked Happiness Every Day</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Cakes</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+    Welcome to Our Bakery 🍰
+</div>
+
+<div class="container">
+    <h2>Our Best Sellers</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?cake">
+            <h3>Chocolate Cake</h3>
+            <p>Rich and creamy delight</p>
+            <div class="price">$15</div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?bread">
+            <h3>Fresh Bread</h3>
+            <p>Warm and soft daily baked</p>
+            <div class="price">$5</div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?cupcake">
+            <h3>Cupcakes</h3>
+            <p>Sweet and colorful treats</p>
+            <div class="price">$8</div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?donut">
+            <h3>Donuts</h3>
+            <p>Soft and sugary goodness</p>
+            <div class="price">$6</div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Sweet Crumbs Bakery</p>
+</footer>
+
+</body>
+</html>
